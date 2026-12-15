@@ -2,29 +2,12 @@ import { motion } from "motion/react";
 import { Check } from "lucide-react";
 import { Pill, Reveal, SectionHeading } from "./ui";
 import { ContactButtons } from "./ContactButtons";
-import hematImage from "@/assets/paket/hemat.webp";
 import portableImage from "@/assets/paket/portable.webp";
 import platinumImage from "@/assets/paket/platinum.webp";
 import neonPremiumImage from "@/assets/paket/neonbox premium.webp";
 import neonLuxuryImage from "@/assets/paket/neonbox luxury.webp";
 
 const packages = [
-  {
-    name: "Paket Hemat",
-    image:
-      hematImage,
-    price: "Rp 3.450.000",
-    note: "Paket awal Be Nice Coffee",
-    desc: "Pilihan paling ekonomis untuk memulai bisnis minuman dengan modal terjangkau.",
-    items: [
-      "Peralatan jualan lengkap",
-      "Perlengkapan packaging",
-      "Bahan baku",
-      "Apron & perlengkapan operasional",
-      "Daftar menu",
-      "SOP panduan usaha",
-    ],
-  },
   {
     name: "Paket Portable",
     image:
@@ -110,7 +93,7 @@ export function Pricing() {
       <SectionHeading
         className="mt-3"
         lines={[
-          <>Lima Paket</>,
+          <>Empat Paket</>,
           <>
             Usaha <em className="italic">Benice</em>
           </>,
@@ -127,7 +110,7 @@ export function Pricing() {
 
       <div className="mt-8 flex flex-wrap items-center justify-between gap-3 text-xs text-muted-foreground">
         <span>Sesuaikan paket dengan lokasi dan target usaha kamu.</span>
-        <span className="font-bold uppercase tracking-[0.14em] text-primary">Harga mulai Rp 3,45 juta · tanpa royalti</span>
+        <span className="font-bold uppercase tracking-[0.14em] text-primary">Pilih paket sesuai kebutuhan · tanpa royalti</span>
       </div>
       </div>
 
